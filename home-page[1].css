@@ -1,0 +1,28 @@
+/* Homepage background: the photograph is displayed without altering it. */
+.homepage .cinema {
+  background: #171c1c;
+}
+
+.homepage .home-background {
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+
+.homepage .cinema-shade {
+  background:
+    linear-gradient(90deg,
+      rgba(6, 9, 8, 0.48) 0%,
+      rgba(6, 9, 8, 0.14) 60%,
+      rgba(6, 9, 8, 0.04) 100%),
+    linear-gradient(180deg,
+      rgba(6, 9, 8, 0.30) 0%,
+      rgba(6, 9, 8, 0.08) 38%,
+      rgba(6, 9, 8, 0.28) 64%,
+      rgba(6, 9, 8, 0.70) 100%);
+}
+
+@media (max-width: 760px) {
+  .homepage .home-background {
+    object-position: 52% 50%;
+  }
+}
