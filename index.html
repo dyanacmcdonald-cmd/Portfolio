@@ -33,6 +33,20 @@
         color: #fff;
         text-shadow: 0 2px 24px #0009;
       }
+      .homepage .home-mission {
+        font-family: Georgia, 'Times New Roman', serif;
+        font-size: clamp(18px, 2.2vw, 34px);
+        line-height: 1.45;
+        font-weight: 400;
+        letter-spacing: 0;
+        margin-top: 24px;
+        color: #fff;
+        white-space: normal;
+        text-shadow: 0 2px 12px #000;
+      }
+      @media (max-width: 760px) {
+        .homepage .mission-break { display: none; }
+      }
       @media (max-width: 760px) {
         .homepage .cinema-title { bottom: 22%; }
       }
@@ -60,6 +74,7 @@
         <div class="cinema-shade" aria-hidden="true"></div>
         <div class="cinema-title">
           <h1 id="home-title">Daniel Yanac McDonald</h1>
+          <p class="home-mission">Through my filmmaking, I want to be known for capturing content<br class="mission-break"> that is a key piece in pushing the final mission forward.</p>
         </div>
       </section>
       <nav class="section-jump" aria-label="About and purpose">
