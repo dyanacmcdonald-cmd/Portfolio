@@ -97,6 +97,13 @@
           gap: 16px;
         }
       }
+      /* Align the biography with the first photo beneath My Goal. */
+      .homepage .home-bio-copy {
+        padding-top: calc(clamp(38.08px, 4.256vw, 64.96px) + 32px);
+      }
+      @media (max-width: 760px) {
+        .homepage .home-bio-copy { padding-top: 0; }
+      }
     </style>
     <script src="script.js" defer></script>
     <style>
