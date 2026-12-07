@@ -14,6 +14,11 @@
       @media (max-width: 760px) {
         .site-header nav { grid-template-columns: repeat(4, minmax(0, 1fr)); }
       }
+      .project-page .cinema-shade {
+        background:
+          linear-gradient(180deg, transparent 45%, var(--paper, #101310) 100%),
+          linear-gradient(180deg, rgba(0,0,0,.62), transparent 35%, rgba(0,0,0,.3) 50%, rgba(0,0,0,.82));
+      }
     </style>
   </head>
   <body id="top" class="project-page">
@@ -49,10 +54,6 @@
           <button class="play-toggle" type="button" data-controls="opening-film" aria-label="Pause opening video">Pause video <span aria-hidden="true">Ⅱ</span></button>
         </div>
       </section>
-      <div class="film-caption">
-        <span>Behind the Scenes at OMNIMAX | Interview with James Burns</span>
-        <span>Silent sequence</span>
-      </div>
       <section class="project-story section-pad" aria-labelledby="project-title">
         <div>
           <span class="eyebrow">01 / The project</span>
